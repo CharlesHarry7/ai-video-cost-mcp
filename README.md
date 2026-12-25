@@ -51,7 +51,9 @@ node index.mjs compare 5 1080p
 | **Seedance 2.6** | 4K + audio | 174 cr/s | 870 cr | $9.66 – $11.37 | $6.50 |
 
 - **Interactive Calculator (No Login):** [aivd.ai/video-cost-calculator](https://aivd.ai/video-cost-calculator?utm_source=github&utm_medium=readme&utm_campaign=ai_video_cost_mcp)
+- **Full 60-Second Cost-Per-Minute Table:** [AI Video Cost Per Minute (2026)](https://aivd.ai/blog/ai-video-cost-per-minute-2026?utm_source=github&utm_medium=readme&utm_campaign=ai_video_cost_mcp)
 - **Try All Models Without a Monthly Subscription:** [$4.9 Trial Pack (375 credits, 1-year validity, Alipay/WeChat Pay/Apple Pay/Cards)](https://aivd.ai/pricing?buy=prod_aivd_pack_trial&utm_source=github&utm_medium=readme&utm_campaign=ai_video_cost_mcp)
+- **Companion Pricing Benchmark & Python CLI:** [CharlesHarry7/ai-video-pricing-benchmark](https://github.com/CharlesHarry7/ai-video-pricing-benchmark)
 - **Companion Prompt Templates Repo:** [CharlesHarry7/ai-video-prompt-templates-2026](https://github.com/CharlesHarry7/ai-video-prompt-templates-2026)
 
 ## License
