@@ -1,0 +1,27 @@
+{
+  "name": "ai-video-cost-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server and CLI for estimating real per-clip USD & credit costs across Seedance 2.6, Kling 4.5, Veo 3.1, Veo 3.1 Lite, Wan 3.0, HappyWan, MiniMax H3, MAGI-2, and Vidu Q4 (live feed: aivd.ai).",
+  "type": "module",
+  "bin": {
+    "ai-video-cost-mcp": "./index.mjs"
+  },
+  "scripts": {
+    "start": "node ./index.mjs",
+    "test": "node ./test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ai-video",
+    "seedance",
+    "kling",
+    "veo",
+    "wan",
+    "pricing",
+    "cost-calculator"
+  ],
+  "homepage": "https://aivd.ai/video-cost-calculator?utm_source=github&utm_medium=repo&utm_campaign=ai_video_cost_mcp",
+  "license": "MIT"
+}
